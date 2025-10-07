@@ -44,14 +44,9 @@ This system is designed to be modular and expandable, suitable for **academic pr
 
 ---
 
-## 📂 Folder Structure
-
-
-
-
 
 	
-# 🧠 Future Enhancements
+## 🧠 Future Enhancements
 
 🔸 Add inverse kinematics for precise end-effector positioning
 
